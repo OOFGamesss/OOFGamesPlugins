@@ -112,7 +112,7 @@ Type `/xlplugins`, search for **Mini Games Emporium**, and click Install!
 
 <img src="images/spinthebottle.png" alt="Spin The Bottle Icon" width="350" />
 
-Run Spin the Bottle at your venue with a roster that sticks between spins. **Spin The Bottle** is a Dalamud plugin that passes the bottle from player to player with plain `/random` or `/dice` rolls, with public and private games, a 3D bottle that spins on the floor for anyone running the plugin, editable ideas for when the asker is stuck, and saveable settings profiles.
+Run Spin the Bottle at your venue with a roster that sticks between spins. **Spin The Bottle** is a Dalamud plugin that passes the bottle from player to player with plain `/random` or `/dice` rolls, with public and private games, a 3D bottle you place on the floor for players with Gamba Where to see, editable ideas for when the asker is stuck, and saveable settings profiles.
 
 [Find out more about Spin The Bottle](https://github.com/OOFGamesss/SpinTheBottle)
 
@@ -128,7 +128,7 @@ Type `/xlplugins`, search for **Spin The Bottle**, and click Install!
 <br>`/stb` - Opens the main plugin window.<br>
 `/stb config` - Opens directly to the settings section.<br>
 `/stbstart` - Opens a session.<br>
-`/stbstop` - Ends the session in progress, or stops following somebody else's.<br>
+`/stbstop` - Ends the session in progress.<br>
 `/stbspin` - Spins the bottle.
 
 ---
