@@ -27,6 +27,22 @@ Type `/xlplugins`, search for **Aetheric Flow**, and click Install!
 
 ---
 
+## 🎵 Bardic Memory
+
+<img src="images/bardicmemory.png" alt="Bardic Memory Icon" width="350" />
+
+Guess the tune from FFXIV's orchestrion library. **Bardic Memory** is a Dalamud plugin that plays you the opening half second of a random orchestrion track and asks you to name it for six points, or lets you stretch the clip to 15 seconds as the points come down.
+
+[Find out more about Bardic Memory](https://github.com/OOFGamesss/BardicMemory)
+
+### How to Install
+Type `/xlplugins`, search for **Bardic Memory**, and click Install!
+
+### Commands
+<br>`/bardicmemory` - Opens the main plugin window.
+
+---
+
 ## 🏁 Chocobo Racing
 
 <img src="images/chocoboracinggamba.png" alt="Chocobo Racing Gamba Screenshot" width="350" />
@@ -89,6 +105,31 @@ Type `/xlplugins`, search for **Mini Games Emporium**, and click Install!
 ### Commands
 <br>`/mge` or `/minigamesemporium` - Opens the main plugin window.<br>
 `/mgeconfig` - Opens directly to the Settings tab.
+
+---
+
+## 🍾 Spin The Bottle
+
+<img src="images/spinthebottle.png" alt="Spin The Bottle Icon" width="350" />
+
+Run Spin the Bottle at your venue with a roster that sticks between spins. **Spin The Bottle** is a Dalamud plugin that passes the bottle from player to player with plain `/random` or `/dice` rolls, with public and private games, a 3D bottle that spins on the floor for anyone running the plugin, editable ideas for when the asker is stuck, and saveable settings profiles.
+
+[Find out more about Spin The Bottle](https://github.com/OOFGamesss/SpinTheBottle)
+
+### How to Install
+Type `/xlsettings` in the in-game chat.<br>
+Go to the **Experimental** tab.<br>
+Paste this link into the Custom Plugin Repositories at the bottom:<br>
+`https://puni.sh/api/repository/oof-games`<br>
+Click the **+** button, ensure it is **Enabled**, and click **Save and Close**.<br>
+Type `/xlplugins`, search for **Spin The Bottle**, and click Install!
+
+### Commands
+<br>`/stb` - Opens the main plugin window.<br>
+`/stb config` - Opens directly to the settings section.<br>
+`/stbstart` - Opens a session.<br>
+`/stbstop` - Ends the session in progress, or stops following somebody else's.<br>
+`/stbspin` - Spins the bottle.
 
 ---
 
